@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Statement Copier</string>
+    <string name="service_description">Reads the text visible in the target app so it can be copied to the clipboard. Nothing leaves the device.</string>
+</resources>
